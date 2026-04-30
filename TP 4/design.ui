@@ -1,0 +1,550 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1190</width>
+    <height>967</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <widget class="QGroupBox" name="groupBox_audio">
+    <property name="geometry">
+     <rect>
+      <x>10</x>
+      <y>10</y>
+      <width>1161</width>
+      <height>530</height>
+     </rect>
+    </property>
+    <property name="title">
+     <string>Traitement du son numérique</string>
+    </property>
+    <widget class="QGroupBox" name="groupBox_analyse_audio">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>20</y>
+       <width>1131</width>
+       <height>175</height>
+      </rect>
+     </property>
+     <property name="title">
+      <string>Analyse du signal audio</string>
+     </property>
+     <widget class="QPushButton" name="pushButton_charger_wav">
+      <property name="geometry">
+       <rect>
+        <x>10</x>
+        <y>80</y>
+        <width>151</width>
+        <height>30</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>Charger le fichier .wav</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_caract_audio">
+      <property name="geometry">
+       <rect>
+        <x>160</x>
+        <y>15</y>
+        <width>291</width>
+        <height>20</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>Caractéristiques</string>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignCenter</set>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_signal_temporel">
+      <property name="geometry">
+       <rect>
+        <x>430</x>
+        <y>15</y>
+        <width>681</width>
+        <height>20</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>Signal temporel</string>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignCenter</set>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_2">
+      <property name="geometry">
+       <rect>
+        <x>430</x>
+        <y>38</y>
+        <width>681</width>
+        <height>125</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string/>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_6">
+      <property name="geometry">
+       <rect>
+        <x>200</x>
+        <y>40</y>
+        <width>221</width>
+        <height>100</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string/>
+      </property>
+     </widget>
+    </widget>
+    <widget class="QGroupBox" name="groupBox_echantillonnage">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>205</y>
+       <width>1131</width>
+       <height>155</height>
+      </rect>
+     </property>
+     <property name="title">
+      <string>Échantillonnage</string>
+     </property>
+     <widget class="QRadioButton" name="radioButton_fe2">
+      <property name="geometry">
+       <rect>
+        <x>10</x>
+        <y>25</y>
+        <width>70</width>
+        <height>20</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>Fe / 2</string>
+      </property>
+     </widget>
+     <widget class="QRadioButton" name="radioButton_fe4">
+      <property name="geometry">
+       <rect>
+        <x>10</x>
+        <y>50</y>
+        <width>70</width>
+        <height>20</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>Fe / 4</string>
+      </property>
+     </widget>
+     <widget class="QRadioButton" name="radioButton_fe8">
+      <property name="geometry">
+       <rect>
+        <x>10</x>
+        <y>75</y>
+        <width>70</width>
+        <height>20</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>Fe / 8</string>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="pushButton_valider">
+      <property name="geometry">
+       <rect>
+        <x>10</x>
+        <y>105</y>
+        <width>80</width>
+        <height>28</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>Valider</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_signal_echantillonne">
+      <property name="geometry">
+       <rect>
+        <x>100</x>
+        <y>5</y>
+        <width>600</width>
+        <height>20</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>Signal échantillonné</string>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignCenter</set>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_3">
+      <property name="geometry">
+       <rect>
+        <x>100</x>
+        <y>25</y>
+        <width>1021</width>
+        <height>120</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string/>
+      </property>
+     </widget>
+    </widget>
+    <widget class="QGroupBox" name="groupBox_compression_audio">
+     <property name="geometry">
+      <rect>
+       <x>0</x>
+       <y>370</y>
+       <width>1141</width>
+       <height>155</height>
+      </rect>
+     </property>
+     <property name="title">
+      <string>Compression</string>
+     </property>
+     <widget class="QPushButton" name="pushButton_compresser_audio">
+      <property name="geometry">
+       <rect>
+        <x>10</x>
+        <y>30</y>
+        <width>100</width>
+        <height>28</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>Compresser</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_spectre">
+      <property name="geometry">
+       <rect>
+        <x>120</x>
+        <y>5</y>
+        <width>600</width>
+        <height>20</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>Spectre du signal</string>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignCenter</set>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_4">
+      <property name="geometry">
+       <rect>
+        <x>120</x>
+        <y>25</y>
+        <width>1011</width>
+        <height>120</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string/>
+      </property>
+     </widget>
+    </widget>
+   </widget>
+   <widget class="QGroupBox" name="groupBox_video">
+    <property name="geometry">
+     <rect>
+      <x>10</x>
+      <y>550</y>
+      <width>1161</width>
+      <height>380</height>
+     </rect>
+    </property>
+    <property name="title">
+     <string>Traitement de la vidéo numérique</string>
+    </property>
+    <widget class="QGroupBox" name="groupBox_analyse_video">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>20</y>
+       <width>1131</width>
+       <height>175</height>
+      </rect>
+     </property>
+     <property name="title">
+      <string>Analyse de vidéo</string>
+     </property>
+     <widget class="QPushButton" name="pushButton_charger_avi">
+      <property name="geometry">
+       <rect>
+        <x>10</x>
+        <y>80</y>
+        <width>141</width>
+        <height>30</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>Charger la vidéo .avi</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_caract_video">
+      <property name="geometry">
+       <rect>
+        <x>160</x>
+        <y>15</y>
+        <width>230</width>
+        <height>20</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>Caractéristiques</string>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignCenter</set>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_apercu_video">
+      <property name="geometry">
+       <rect>
+        <x>430</x>
+        <y>15</y>
+        <width>681</width>
+        <height>20</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>Aperçu vidéo (trames)</string>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignCenter</set>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_5">
+      <property name="geometry">
+       <rect>
+        <x>160</x>
+        <y>38</y>
+        <width>260</width>
+        <height>120</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string/>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label">
+      <property name="geometry">
+       <rect>
+        <x>210</x>
+        <y>-370</y>
+        <width>311</width>
+        <height>71</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string/>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_7">
+      <property name="geometry">
+       <rect>
+        <x>430</x>
+        <y>38</y>
+        <width>681</width>
+        <height>125</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string/>
+      </property>
+     </widget>
+    </widget>
+    <widget class="QGroupBox" name="groupBox_compression_video">
+     <property name="geometry">
+      <rect>
+       <x>0</x>
+       <y>205</y>
+       <width>1151</width>
+       <height>168</height>
+      </rect>
+     </property>
+     <property name="title">
+      <string>Compression</string>
+     </property>
+     <widget class="QLabel" name="label_fps">
+      <property name="geometry">
+       <rect>
+        <x>10</x>
+        <y>25</y>
+        <width>40</width>
+        <height>20</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>FPS</string>
+      </property>
+     </widget>
+     <widget class="QTextEdit" name="textEdit_fps">
+      <property name="geometry">
+       <rect>
+        <x>55</x>
+        <y>22</y>
+        <width>70</width>
+        <height>26</height>
+       </rect>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_width">
+      <property name="geometry">
+       <rect>
+        <x>10</x>
+        <y>60</y>
+        <width>45</width>
+        <height>20</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>Width</string>
+      </property>
+     </widget>
+     <widget class="QTextEdit" name="textEdit_width">
+      <property name="geometry">
+       <rect>
+        <x>55</x>
+        <y>57</y>
+        <width>70</width>
+        <height>26</height>
+       </rect>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_codec">
+      <property name="geometry">
+       <rect>
+        <x>135</x>
+        <y>60</y>
+        <width>45</width>
+        <height>20</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>Codec</string>
+      </property>
+     </widget>
+     <widget class="QListWidget" name="listWidget_codec">
+      <property name="geometry">
+       <rect>
+        <x>185</x>
+        <y>22</y>
+        <width>90</width>
+        <height>80</height>
+       </rect>
+      </property>
+      <item>
+       <property name="text">
+        <string>mp4v</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>MJPG</string>
+       </property>
+      </item>
+      <item>
+       <property name="text">
+        <string>XVID</string>
+       </property>
+      </item>
+     </widget>
+     <widget class="QLabel" name="label_height">
+      <property name="geometry">
+       <rect>
+        <x>10</x>
+        <y>95</y>
+        <width>45</width>
+        <height>20</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>Height</string>
+      </property>
+     </widget>
+     <widget class="QTextEdit" name="textEdit_height">
+      <property name="geometry">
+       <rect>
+        <x>55</x>
+        <y>92</y>
+        <width>70</width>
+        <height>26</height>
+       </rect>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_caract_apres_compression">
+      <property name="geometry">
+       <rect>
+        <x>300</x>
+        <y>10</y>
+        <width>400</width>
+        <height>20</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>Caractéristiques après compression</string>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignCenter</set>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="pushButton_compresser_video">
+      <property name="geometry">
+       <rect>
+        <x>40</x>
+        <y>133</y>
+        <width>100</width>
+        <height>28</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>Compresser</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_8">
+      <property name="geometry">
+       <rect>
+        <x>300</x>
+        <y>35</y>
+        <width>491</width>
+        <height>120</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string/>
+      </property>
+     </widget>
+    </widget>
+   </widget>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>1190</width>
+     <height>26</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
